@@ -1,4 +1,3 @@
 package com.docassistant.config;
 
-public enum SearchMode {
-}
+public enum SearchMode { VECTOR, HYBRID }
